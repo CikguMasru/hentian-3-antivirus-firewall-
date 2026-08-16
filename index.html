@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="ms">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        SKSTP2 Cyber Antivirus Firewall - Full System Scan
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+<body>
+
+
+<!-- ===================================================== -->
+<!-- HENTIAN 3 : FULL SYSTEM SCAN - PERMULAAN -->
+<!-- ===================================================== -->
+
+<div
+    class="page active"
+    id="pageStart"
+>
+
+    <div class="container">
+
+
+        <!-- LOGO SEKOLAH -->
+
+        <div class="logo">
+
+            <img
+                src="assets/image/logo.png"
+                alt="Logo SK Sri Tanjung Papat 2"
+            >
+
+        </div>
+
+
+        <!-- TAJUK -->
+
+        <h1>
+            SKSTP2
+        </h1>
+
+
+        <h2>
+            CYBER ANTIVIRUS FIREWALL
+        </h2>
+
+
+        <p class="subtitle">
+            PPDa DIGITAL SECURITY SYSTEM
+        </p>
+
+
+        <div class="divider"></div>
+
+
+        <!-- NAMA HENTIAN -->
+
+        <h3>
+            FULL SYSTEM SCAN
+        </h3>
+
+
+        <p class="scanSubtitle">
+            COMPLETE 100%
+        </p>
+
+
+        <!-- THREAT -->
+
+        <div class="threatBox">
+
+            <div class="threatTitle">
+                CURRENT THREAT LEVEL
+            </div>
+
+
+            <div
+                id="threatPercent"
+                class="threatPercent"
+            >
+                100%
+            </div>
+
+
+            <div class="threatBar">
+
+                <div
+                    id="threatBarFill"
+                    class="threatBarFill"
+                    style="width:100%;"
+                ></div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ARAHAN -->
+
+        <p class="instruction">
+
+            FULL SYSTEM SCAN mengesan semua
+            ancaman virus DARVIH.
+
+            <br>
+
+            Jawab 3 soalan untuk membersihkan
+            sistem sepenuhnya.
+
+            <br>
+
+            Sasaran:
+            <b>100% SYSTEM SCAN</b>
+
+        </p>
+
+
+        <!-- BUTANG -->
+
+        <button
+            class="btnBlue"
+            onclick="mulaFullSystemScan()"
+        >
+
+            🔍 MULAKAN FULL SYSTEM SCAN
+
+        </button>
+
+
+        <!-- FOOTER -->
+
+        <div class="footer">
+
+            SK Sri Tanjung Papat 2 Sandakan
+
+            <br>
+
+            Cyber Antivirus Firewall
+
+            <br>
+
+            HENTIAN 3
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+<!-- ===================================================== -->
+<!-- HALAMAN 2 : VIRUS DARVIH -->
+<!-- ===================================================== -->
+
+<div
+    class="page"
+    id="pageScan"
+>
+
+    <div class="container">
+
+
+        <!-- LOGO -->
+
+        <div class="logo">
+
+            <img
+                src="assets/image/logo.png"
+                alt="Logo SKSTP2"
+            >
+
+        </div>
+
+
+        <!-- TAJUK -->
+
+        <h2>
+            FULL SYSTEM SCAN
+        </h2>
+
+
+        <p class="scanSubtitle">
+            COMPLETE 100%
+        </p>
+
+
+        <!-- AMARAN -->
+
+        <div class="warningTitle">
+
+            ⚠ FULL SYSTEM THREATS DETECTED ⚠
+
+        </div>
+
+
+        <!-- ================================================= -->
+        <!-- 6 VIRUS DARVIH -->
+        <!-- ================================================= -->
+
+        <div class="virusGrid">
+
+
+            <!-- DADAH -->
+
+            <div class="virusCard pulse">
+
+                <div class="virusIcon">
+                    💊
+                </div>
+
+                <h3>
+                    DADAH
+                </h3>
+
+            </div>
+
+
+            <!-- ALKOHOL -->
+
+            <div class="virusCard pulse">
+
+                <div class="virusIcon">
+                    🍺
+                </div>
+
+                <h3>
+                    ALKOHOL
+                </h3>
+
+            </div>
+
+
+            <!-- ROKOK -->
+
+            <div class="virusCard pulse">
+
+                <div class="virusIcon">
+                    🚬
+                </div>
+
+                <h3>
+                    ROKOK
+                </h3>
+
+            </div>
+
+
+            <!-- VAPE -->
+
+            <div class="virusCard pulse">
+
+                <div class="virusIcon">
+                    💨
+                </div>
+
+                <h3>
+                    VAPE
+                </h3>
+
+            </div>
+
+
+            <!-- INHALEN -->
+
+            <div class="virusCard pulse">
+
+                <div class="virusIcon">
+                    🫁
+                </div>
+
+                <h3>
+                    INHALEN
+                </h3>
+
+            </div>
+
+
+            <!-- HIV AIDS -->
+
+            <div class="virusCard pulse">
+
+                <div class="virusIcon">
+                    🦠
+                </div>
+
+                <h3>
+                    HIV / AIDS
+                </h3>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- STATUS -->
+
+        <div class="scanStatusBox">
+
+            <div class="scanStatusTitle">
+                FULL SYSTEM SCAN STATUS
+            </div>
+
+
+            <div
+                id="scanStatus"
+                class="scanStatus"
+            >
+                READY
+            </div>
+
+        </div>
+
+
+        <!-- THREAT -->
+
+        <div class="threatBox">
+
+            <div class="threatTitle">
+                THREAT LEVEL
+            </div>
+
+
+            <div
+                id="scanThreatPercent"
+                class="threatPercent"
+            >
+                100%
+            </div>
+
+
+            <div class="threatBar">
+
+                <div
+                    id="scanThreatBarFill"
+                    class="threatBarFill"
+                    style="width:100%;"
+                ></div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BUTANG -->
+
+        <button
+            class="btnBlue"
+            onclick="bukaSoalan()"
+        >
+
+            🔍 MULAKAN IMBASAN PENUH
+
+        </button>
+
+
+    </div>
+
+</div>
+
+
+<!-- ===================================================== -->
+<!-- HALAMAN 3 : SOALAN -->
+<!-- ===================================================== -->
+
+<div
+    class="page"
+    id="pageQuestion"
+>
+
+    <div class="container">
+
+
+        <!-- LOGO -->
+
+        <div class="logo">
+
+            <img
+                src="assets/image/logo.png"
+                alt="Logo SKSTP2"
+            >
+
+        </div>
+
+
+        <!-- TAJUK -->
+
+        <h2>
+            FULL SYSTEM SCAN
+        </h2>
+
+
+        <p class="scanSubtitle">
+            COMPLETE 100%
+        </p>
+
+
+        <!-- NOMBOR SOALAN -->
+
+        <div
+            id="questionNumber"
+            class="questionNumber"
+        >
+
+            SOALAN 1 DARIPADA 3
+
+        </div>
+
+
+        <!-- SOALAN -->
+
+        <div
+            id="questionBox"
+            class="questionBox"
+        >
+
+            Apakah maksud DARVIH dalam
+            program pencegahan?
+
+        </div>
+
+
+        <!-- JAWAPAN -->
+
+        <div
+            id="answerArea"
+            class="answerArea"
+        >
+
+            <button
+                class="answer"
+                onclick="jawapanFullSystemScan(0)"
+            >
+
+                A. Dadah, Alkohol, Rokok, Vape,
+                Inhalen, HIV / AIDS
+
+            </button>
+
+
+            <button
+                class="answer"
+                onclick="jawapanFullSystemScan(1)"
+            >
+
+                B. Dadah, Air, Rokok, Virus,
+                Inhalan, Hospital
+
+            </button>
+
+
+            <button
+                class="answer"
+                onclick="jawapanFullSystemScan(2)"
+            >
+
+                C. Dadah, Alkohol, Rehat,
+                Vaksin, Inhalan, HIV
+
+            </button>
+
+
+            <button
+                class="answer"
+                onclick="jawapanFullSystemScan(3)"
+            >
+
+                D. Dadah, Rokok, Vape,
+                Inhalan, Virus, Alkohol
+
+            </button>
+
+        </div>
+
+
+        <!-- STATUS -->
+
+        <div
+            id="questionStatus"
+            class="questionStatus"
+        ></div>
+
+
+        <!-- PROGRESS -->
+
+        <div class="questionProgress">
+
+            <span>
+                THREAT LEVEL
+            </span>
+
+
+            <strong
+                id="questionThreat"
+            >
+                100%
+            </strong>
+
+        </div>
+
+
+        <div class="threatBar">
+
+            <div
+                id="questionThreatBar"
+                class="threatBarFill"
+                style="width:100%;"
+            ></div>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+<!-- ===================================================== -->
+<!-- HALAMAN 4 : FULL SYSTEM SCAN COMPLETE -->
+<!-- ===================================================== -->
+
+<div
+    class="page"
+    id="pageComplete"
+>
+
+    <div class="container">
+
+
+        <!-- LOGO -->
+
+        <div class="logo">
+
+            <img
+                src="assets/image/logo.png"
+                alt="Logo SKSTP2"
+            >
+
+        </div>
+
+
+        <!-- SHIELD -->
+
+        <div class="successShield">
+            🛡️
+        </div>
+
+
+        <!-- TAHNIAH -->
+
+        <h1 class="successTitle">
+            TAHNIAH
+        </h1>
+
+
+        <!-- COMPLETE -->
+
+        <h2>
+            FULL SYSTEM SCAN COMPLETED
+        </h2>
+
+
+        <!-- 0% -->
+
+        <div class="completePercent">
+            0%
+        </div>
+
+
+        <p class="successSubtitle">
+            THREAT LEVEL: 0%
+        </p>
+
+
+        <!-- MESEJ -->
+
+        <p class="subtitle">
+
+            🎉 Semua ancaman virus DARVIH
+            berjaya dikenal pasti.
+
+            <br><br>
+
+            <b>
+                FULL SYSTEM SCAN BERJAYA
+                DISELESAIKAN
+            </b>
+
+            <br><br>
+
+            Sistem kini bersedia untuk
+            <b>ANTIVIRUS UPDATE</b>.
+
+        </p>
+
+
+        <!-- STATUS -->
+
+        <div class="scanStatusBox">
+
+            <div class="scanStatusTitle">
+                SYSTEM STATUS
+            </div>
+
+
+            <div
+                class="scanStatus"
+                style="color:#00ff91;"
+            >
+
+                ✓ ALL THREATS CLEARED
+
+            </div>
+
+        </div>
+
+
+        <!-- BUTANG ANTIVIRUS UPDATE -->
+
+        <button
+            class="btnBlue"
+            onclick="teruskanAntivirusUpdate()"
+        >
+
+            ➡️ TERUSKAN KE ANTIVIRUS UPDATE
+
+        </button>
+
+
+        <!-- EJEN BAHARU -->
+
+        <button
+            class="btnBlue"
+            onclick="imbasEjenBaharu()"
+        >
+
+            🔄 IMBAS EJEN BAHARU
+
+        </button>
+
+
+    </div>
+
+</div>
+
+
+<!-- ===================================================== -->
+<!-- HALAMAN 5 : JAWAPAN SALAH -->
+<!-- ===================================================== -->
+
+<div
+    class="page"
+    id="pageWrong"
+>
+
+    <div class="container">
+
+
+        <div class="warningIcon">
+            ⚠️
+        </div>
+
+
+        <h1 class="wrongTitle">
+            JAWAPAN BELUM TEPAT
+        </h1>
+
+
+        <p class="subtitle">
+            Sila cuba lagi.
+        </p>
+
+
+        <button
+            class="btnBlue"
+            onclick="kembaliKeSoalan()"
+        >
+
+            ↩️ CUBA LAGI
+
+        </button>
+
+
+    </div>
+
+</div>
+
+
+<!-- ===================================================== -->
+<!-- AUDIO : JAWAPAN BETUL -->
+<!-- ===================================================== -->
+
+<audio
+    id="audioBetul"
+    preload="auto"
+>
+
+    <source
+        src="assets/audio/betul.wav"
+        type="audio/wav"
+    >
+
+</audio>
+
+
+<!-- ===================================================== -->
+<!-- AUDIO : FULL SYSTEM SCAN COMPLETE -->
+<!-- ===================================================== -->
+
+<audio
+    id="audioFullSystemScanComplete"
+    preload="auto"
+>
+
+    <source
+        src="assets/audio/full_system_scan_complete.wav"
+        type="audio/wav"
+    >
+
+</audio>
+
+
+<!-- ===================================================== -->
+<!-- AUDIO : TAHNIAH TERUSKAN KE ANTIVIRUS UPDATE -->
+<!-- ===================================================== -->
+
+<audio
+    id="audioTahniahAntivirusUpdate"
+    preload="auto"
+>
+
+    <source
+        src="assets/audio/tahniah_teruskan_ke_antivirus_update.wav"
+        type="audio/wav"
+    >
+
+</audio>
+
+
+<!-- ===================================================== -->
+<!-- AUDIO : JAWAPAN SALAH -->
+<!-- ===================================================== -->
+
+<audio
+    id="audioSalah"
+    preload="auto"
+>
+
+    <source
+        src="assets/audio/maaf_jawapan_belum_tepat.wav"
+        type="audio/wav"
+    >
+
+</audio>
+
+
+<!-- ===================================================== -->
+<!-- AUDIO : CUBA LAGI -->
+<!-- ===================================================== -->
+
+<audio
+    id="audioCubaLagi"
+    preload="auto"
+>
+
+    <source
+        src="assets/audio/cuba_lagi.wav"
+        type="audio/wav"
+    >
+
+</audio>
+
+
+<!-- ===================================================== -->
+<!-- JAVASCRIPT -->
+<!-- ===================================================== -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
